@@ -1,4 +1,4 @@
-# Hassaam Portfolio
+# Hassam Portfolio
 
 A Visual Studio Code themed developer portfolio built with Next.js and deployed on Vercel.
 

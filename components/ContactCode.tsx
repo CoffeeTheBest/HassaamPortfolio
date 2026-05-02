@@ -8,8 +8,8 @@ const contactItems = [
   },
   {
     social: 'github',
-    link: 'CoffeeTheBest',
-    href: 'https://github.com/CoffeeTheBest',
+    link: 'HassamQureshi46',
+    href: 'https://github.com/HassamQureshi46',
   },
 ];
 

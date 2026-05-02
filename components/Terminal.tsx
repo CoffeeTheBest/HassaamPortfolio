@@ -51,7 +51,7 @@ const commands: Record<string, () => string[]> = {
   contact: () => [
     'Contact Information:',
     '  Email:    hassamqureshi8146@gmail.com',
-    '  GitHub:   github.com/CoffeeTheBest',
+    '  GitHub:   github.com/HassamQureshi46',
   ],
   themes: () => [
     'Available themes:',

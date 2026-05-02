@@ -24,7 +24,7 @@ const AboutPage = () => {
           
           <div className={styles.headerActions}>
             <a 
-              href="https://github.com/CoffeeTheBest" 
+              href="https://github.com/HassamQureshi46" 
               target="_blank" 
               rel="noopener noreferrer"
               className={styles.iconButton}

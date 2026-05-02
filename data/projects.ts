@@ -8,35 +8,35 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'Driwwwle',
+    title: 'E-Commerce Dashboard',
     description:
-      'Discover creative websites and developers. A portal for you to share your projects.',
-    logo: '/logos/driwwwle.svg',
-    link: 'https://github.com/CoffeeTheBest/driwwwle',
-    slug: 'driwwwle',
+      'A comprehensive dashboard for managing e-commerce operations, orders, and analytics built with React.',
+    logo: '/logos/react_icon.svg',
+    link: 'https://github.com/HassamQureshi46',
+    slug: 'ecommerce-dashboard',
   },
   {
-    title: 'VSCode Portfolio',
+    title: 'Landing Page Clone',
+    description:
+      'A pixel-perfect clone of a popular SaaS landing page using modern CSS, Flexbox, and Grid.',
+    logo: '/logos/css_icon.svg',
+    link: 'https://github.com/HassamQureshi46',
+    slug: 'landing-page-clone',
+  },
+  {
+    title: 'Portfolio Website',
     description:
       'A Visual Studio Code themed developer portfolio built with Next.js and CSS Modules.',
     logo: '/logos/vsc.svg',
-    link: 'https://github.com/CoffeeTheBest/vscode-portfolio',
+    link: 'https://github.com/HassamQureshi46/HassamPortfolio',
     slug: 'vscode-portfolio',
   },
   {
-    title: 'Subtrackt',
+    title: 'Task Management App',
     description:
-      'A simple and elegant way to track your subscriptions and save money.',
-    logo: '/logos/subtrackt.svg',
-    link: 'https://github.com/CoffeeTheBest/subtrackt',
-    slug: 'subtrackt',
-  },
-  {
-    title: 'Coolify Deployments',
-    description:
-      'VSCode extension to track and deploy your Coolify applications.',
-    logo: '/logos/coolify.svg',
-    link: 'https://github.com/CoffeeTheBest/coolify-vscode-extension',
-    slug: 'coolify-vscode-extension',
+      'A Kanban-style task management web app using React and LocalStorage for state persistence.',
+    logo: '/logos/react_icon.svg',
+    link: 'https://github.com/HassamQureshi46',
+    slug: 'task-management-app',
   },
 ];

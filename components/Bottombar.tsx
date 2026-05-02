@@ -20,7 +20,7 @@ const Bottombar = ({ onTerminalToggle, isTerminalOpen }: BottombarProps) => {
     <footer className={styles.bottomBar}>
       <div className={styles.container}>
         <a
-          href="https://github.com/CoffeeTheBest/HassaamPortfolio"
+          href="https://github.com/HassamQureshi46/HassamPortfolio"
           target="_blank"
           rel="noreferrer noopener"
           className={styles.section}
