@@ -67,7 +67,7 @@ export default async function ArticlesPage() {
           </div>
 
           <a 
-            href="https://dev.to/itsnitinr"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.profileLink}
